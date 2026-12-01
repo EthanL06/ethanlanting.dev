@@ -40,7 +40,16 @@ const About = ({ track }: { track: ListeningTrack | null }) => {
       </div>
 
       <p>
-        I&apos;m currently a Lead Software Engineer @{" "}
+        I&apos;m an incoming Software Engineer Intern @{" "}
+        <Link
+          href={"https://www.microsoft.com/"}
+          className="relative font-semibold text-white transition-colors duration-300 after:absolute after:bottom-0 after:right-0 after:h-[1px] after:w-0 after:bg-current after:transition-all after:duration-300 hover:text-white/80 hover:after:left-0 hover:after:w-full"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Microsoft
+        </Link>
+        . Right now I&apos;m a Lead Software Engineer @{" "}
         <Link
           className="relative font-semibold text-white transition-colors duration-300 after:absolute after:bottom-0 after:right-0 after:h-[1px] after:w-0 after:bg-current after:transition-all after:duration-300 hover:text-white/80 hover:after:left-0 hover:after:w-full"
           href={
@@ -50,17 +59,17 @@ const About = ({ track }: { track: ListeningTrack | null }) => {
           rel="noopener noreferrer"
         >
           BetterCampus
-        </Link>
-        , a Web Developer @{" "}
+        </Link>{" "}
+        and a Web Developer @{" "}
         <Link
           className="relative font-semibold text-white transition-colors duration-300 after:absolute after:bottom-0 after:right-0 after:h-[1px] after:w-0 after:bg-current after:transition-all after:duration-300 hover:text-white/80 hover:after:left-0 hover:after:w-full"
           href={"https://mediaengagement.org/"}
           target="_blank"
           rel="noopener noreferrer"
         >
-          UT Austin
+          UT&nbsp;Austin
         </Link>
-        , and a former Software Engineer Intern @{" "}
+        . Before that, I was a Software Engineer Intern @{" "}
         <Link
           href={"https://www.cloudflare.com/"}
           className="relative font-semibold text-white transition-colors duration-300 after:absolute after:bottom-0 after:right-0 after:h-[1px] after:w-0 after:bg-current after:transition-all after:duration-300 hover:text-white/80 hover:after:left-0 hover:after:w-full"
