@@ -34,6 +34,25 @@ export const projects = [
     ],
   },
   {
+    title: "cook",
+    slug: "cook",
+    description:
+      "An open-source toolkit for shipping with AI agents: specs with live mockups, builds in parallel worktrees, end-to-end verification, and a retro that makes every build smarter. Helps me ship 100+ PRs a week!",
+    media: "/images/cook.png",
+    url: "https://github.com/EthanL06/cook",
+    techStack: [
+      "Claude Code",
+      "Codex",
+      "Bash",
+      "Python",
+      "Paseo",
+      "Lavish",
+      "agent-browser",
+      "GitHub Actions",
+      "Tailscale",
+    ],
+  },
+  {
     title: "UT Dining",
     slug: "ut-dining",
     description:
@@ -55,25 +74,6 @@ export const projects = [
       "Render",
       "GitHub Actions",
       "Husky",
-    ],
-  },
-  {
-    title: "cook",
-    slug: "cook",
-    description:
-      "An open-source toolkit for shipping with AI agents: specs with live mockups, builds in parallel worktrees, end-to-end verification, and a retro that makes every build smarter. Helps me ship 100+ PRs a week!",
-    media: "/images/cook.png",
-    url: "https://github.com/EthanL06/cook",
-    techStack: [
-      "Claude Code",
-      "Codex",
-      "Bash",
-      "Python",
-      "Paseo",
-      "Lavish",
-      "agent-browser",
-      "GitHub Actions",
-      "Tailscale",
     ],
   },
   {
@@ -108,6 +108,25 @@ export const projects = [
     techStack: ["React", "TypeScript", "UnoCSS", "Storybook", "Figma"],
   },
   {
+    title: "Help Me Bevo",
+    slug: "help-me-bevo",
+    description:
+      "A Chrome extension that plays UT Austin's iconic 3rd down animation every time you submit an assignment. I designed and built the UI. Has over 1,000+ downloads!",
+    media: "/images/help-me-bevo.png",
+    url: "https://github.com/arjohnsonn/Help-Me-Bevo",
+    techStack: ["HTML", "Tailwind CSS", "JavaScript", "Figma"],
+  },
+  {
+    title: "Tap Party",
+    slug: "tap-party",
+    description:
+      "A mobile party game where you challenge your friends in tap-based mini-games. I placed 5th in the Summer 2024 React Jam, and it has been played by 10,000+ players!",
+    media: "/images/tap-party.png",
+    url: "https://join.rune.ai/game/9PpstquO-DQE",
+    repo: "https://github.com/EthanL06/tap-party",
+    techStack: ["React", "TypeScript", "Tailwind CSS", "Zustand", "Rune SDK"],
+  },
+  {
     title: "sharity",
     slug: "sharity",
     description:
@@ -127,41 +146,21 @@ export const projects = [
     ],
   },
   {
-    title: "Help Me Bevo",
-    slug: "help-me-bevo",
+    title: "Duck Wars",
+    slug: "duck-wars",
     description:
-      "A Chrome extension that plays UT Austin's iconic 3rd down animation every time you submit an assignment. I designed and built the UI. Has over 1,000+ downloads!",
-    media: "/images/help-me-bevo.png",
-    url: "https://github.com/arjohnsonn/Help-Me-Bevo",
-    techStack: ["HTML", "Tailwind CSS", "JavaScript", "Figma"],
-  },
-  {
-    title: "HealthGPT",
-    slug: "healthgpt",
-    description:
-      "An AI patient diagonsis system that uses GPT-3 to generate a diagnosis based on patient symptoms. I won 5th in the 2023 Computer Science Youth of America.",
-    media: "/images/healthgpt.png",
-    url: "https://healthgpt-iota.vercel.app/",
-    repo: "https://github.com/EthanL06/healthgpt",
-    techStack: ["Next.js", "Tailwind CSS", "Daisy UI", "OpenAI"],
-  },
-  {
-    title: "Galaxy Adventures",
-    slug: "galaxy-adventures",
-    description:
-      "A proof-of-concept space tourism agency with a comprehensive booking system to plan your next trip to space. I won 2nd in Texas and 4th nationally for the 2023 Webmasters TSA competition.",
-    media: "/images/galaxy-adventures.png",
-    url: "https://galaxyadventures.vercel.app/",
-    repo: "https://github.com/EthanL06/galaxy-adventures",
+      "Battleship, but with ducks! A mobile game that won a competitive $500 Open-Source Spark Grant and has been played by thousands of players.",
+    media: "/images/duck-wars.png",
+    url: "https://join.rune.ai/game/cUZTetGz-AgE",
+    repo: "https://github.com/EthanL06/duckwars",
     techStack: [
-      "Next.js",
+      "React",
       "TypeScript",
       "Tailwind CSS",
       "Framer Motion",
-      "Figma",
+      "Rune SDK",
     ],
   },
-
   {
     title: "ecoNest",
     slug: "econest",
@@ -196,6 +195,32 @@ export const projects = [
       "Zod",
       "React Hook Form",
       "Firebase",
+    ],
+  },
+  {
+    title: "HealthGPT",
+    slug: "healthgpt",
+    description:
+      "An AI patient diagonsis system that uses GPT-3 to generate a diagnosis based on patient symptoms. I won 5th in the 2023 Computer Science Youth of America.",
+    media: "/images/healthgpt.png",
+    url: "https://healthgpt-iota.vercel.app/",
+    repo: "https://github.com/EthanL06/healthgpt",
+    techStack: ["Next.js", "Tailwind CSS", "Daisy UI", "OpenAI"],
+  },
+  {
+    title: "Galaxy Adventures",
+    slug: "galaxy-adventures",
+    description:
+      "A proof-of-concept space tourism agency with a comprehensive booking system to plan your next trip to space. I won 2nd in Texas and 4th nationally for the 2023 Webmasters TSA competition.",
+    media: "/images/galaxy-adventures.png",
+    url: "https://galaxyadventures.vercel.app/",
+    repo: "https://github.com/EthanL06/galaxy-adventures",
+    techStack: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Figma",
     ],
   },
   // {
